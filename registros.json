@@ -1,0 +1,44 @@
+[
+  {
+    "descricao": "aluguel",
+    "valor": 500.0,
+    "tipo": "despesa",
+    "username": "admin",
+    "data": "22/05/2026 20:37"
+  },
+  {
+    "descricao": "luz",
+    "valor": 120.0,
+    "tipo": "despesa",
+    "username": "admin",
+    "data": "22/05/2026 20:37"
+  },
+  {
+    "descricao": "agua",
+    "valor": 120.0,
+    "tipo": "despesa",
+    "username": "admin",
+    "data": "22/05/2026 20:37"
+  },
+  {
+    "descricao": "gasolina",
+    "valor": 200.0,
+    "tipo": "despesa",
+    "username": "admin",
+    "data": "22/05/2026 20:38"
+  },
+  {
+    "descricao": "salario",
+    "valor": 2500.0,
+    "tipo": "receita",
+    "username": "admin",
+    "data": "22/05/2026 20:38"
+  },
+  {
+    "descricao": "terreno",
+    "valor": 2000.0,
+    "tipo": "receita",
+    "username": "admin",
+    "data": "22/05/2026 20:59"
+  }
+]
